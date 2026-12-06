@@ -1,0 +1,13 @@
+{
+  "_what": "Proof that THIS folder is the working copy of this project, not the backup mirror. Written by the parkrun Tracker into _inbox/, which is the only place it writes inside another project. Refreshed every round.",
+  "_howToCheck": "Ask mcp__remote-devices__get_device_info for the connected folders. This project's folder must equal canonicalPath below, and no connected folder may sit under any entry of notTheWorkingTree. The Tracker does not have to be mounted for this.",
+  "project": "Adventurers Podcast",
+  "canonicalPath": "/Users/johanduvenhage/Library/Mobile Documents/com~apple~CloudDocs/Claude Apps/Adventurers Podcast",
+  "parent": "/Users/johanduvenhage/Library/Mobile Documents/com~apple~CloudDocs/Claude Apps",
+  "tracker": "/Users/johanduvenhage/Library/Mobile Documents/com~apple~CloudDocs/Claude Apps/parkrun Tracker",
+  "notTheWorkingTree": [
+    "/Users/johanduvenhage/Claude/Claude Apps"
+  ],
+  "writtenBy": "parkrun Tracker, scripts/exchange.py",
+  "refreshed": "2026-12-06"
+}

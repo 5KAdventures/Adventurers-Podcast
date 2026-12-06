@@ -1,6 +1,6 @@
 {
- "count": 44,
- "digest": "57bce26c97586d904da2e69a4bed5f42",
+ "count": 45,
+ "digest": "35eb6c6c7562f8f8afc3e6fdcdaee27b",
  "files": {
   "404-adventurers-sm.webp": "bbaa784358abdfd5f29ce2cb619b6f2a",
   "404-adventurers.webp": "b9b7c15e6f6b30f6b063c9b74ac6e84f",
@@ -38,16 +38,17 @@
   "art/ep463.webp": "73a58cced604ddae4a5a7a8563ca6bdf",
   "art/ep464.webp": "ef84e3f417ba5f322c9bac268cbc60e1",
   "art/ep465.webp": "d2e26f5a4a8aa2070e774792f0d1d661",
+  "art/ep466.webp": "c151632eef0a92142e1de36cdea1007a",
   "bg-2.webp": "123b4f321dc00c6bd6610663cc15d0c2",
   "bg-3.webp": "26c71c0062ca2616b48b6e6f8f23f96b",
   "bg-4.webp": "4c5f19b34ff0202994a7ed6e479a775c",
   "bg-5.webp": "38ed0ebd0e9b795a66e303f025fc6ddf",
   "card.jpg": "5ee0764eb086323e4381e053ffb6e5ea",
-  "index.html": "77fa82d3a35bb7ceac2edbe587ab99a8",
+  "index.html": "37a608d2f5a44667a665d8717d58bce6",
   "podcast-bg.webp": "1db673b545a2f71ff5f0699892fe924a",
   "sitemap.xml": "a21886d1b871e76633c1594c62f2d318"
  },
  "stamp": 1,
  "tool": "deployed-stamp.py",
- "when": "2026-11-28 05:10:02"
+ "when": "2026-12-04 12:11:45"
 }
