@@ -1,6 +1,6 @@
 # What Adventurers Podcast owes the parkrun Tracker
 
-Written by the Tracker on 2026-12-06 and REPLACED on every run, so this file is always the current position rather than a pile of old notes. Nothing else in this folder is touched.
+Written by the Tracker on 2026-12-08 and REPLACED on every run, so this file is always the current position rather than a pile of old notes. Nothing else in this folder is touched.
 
 ## Gaps in this project's declaration
 
