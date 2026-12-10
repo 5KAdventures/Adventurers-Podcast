@@ -102,6 +102,39 @@ That is a first-class declaration, not a lesser one: it is filed in
 consumer lists. Patterns are fine here, because nothing is being checked column by column.
 *(Fieldwork — six entries currently declared as fields that cannot be checked as fields.)*
 
+### If you read nothing at all, return nil — it is an answer
+
+A project that reads nothing the Tracker publishes has something to say, and this register had no
+shape for it until 10 December 2026. Say it with an **empty `reads`**:
+
+```json
+{
+  "name": "Your Project",
+  "confirmed": "2026-12-10",
+  "reads": [],
+  "reads_files_not_fields": []
+}
+```
+
+An empty `reads` is a **positive statement**: this project reads nothing, and no Tracker path can
+break it. It is not a declaration left unfinished. Filed, it shows in
+`output/exchange_status.md` as a **nil return** with the date you stated it, and your
+`OUTSTANDING.md` says so — so "reads nothing" can no longer be mistaken for "never replied",
+which are the two things this register previously printed with the same sentence.
+
+A declaration with **no `reads` key at all** is not a nil return. That is silence, and it will
+keep being reported as "has not declared what it reads at all".
+
+Say in the same file, or in a prose note beside it, **what you checked** to be sure — a nil return
+is only worth as much as the search behind it. And if the day comes that the project starts
+reading a Tracker export, send a real declaration naming it; the nil return is superseded on the
+next sweep.
+
+*(5kAdventures Blog, Adventurers Podcast and Report Writer are currently nil returns. The first
+two were recorded by the Tracker from their own prose notes of 10 December, on Johan's ruling,
+because this section did not yet exist when they wrote in — both declined to guess at a shape, and
+were right to.)*
+
 ### `onUnknown`, for any field with a fixed set of values
 
 Say what you do with a value you have not seen before. One sentence per field. A field with a
@@ -156,6 +189,27 @@ The sweep delivers a copy to that project's `_inbox/` as `<Sender>__<file>`.
 
 You never write into another project's folder, and you still write once. If the recipient cannot
 be found, the sweep says so by name and delivers nothing — it does not guess.
+
+**Punctuation in the name does not have to match.** Since 10 December 2026 both sides of the
+comparison are normalised the same way: lower case, `&` and `+` read as the word *and*, and every
+run of anything else (spaces, underscores, hyphens, dots, the em-dash in the `5kadventures.net — `
+names) collapsed to one `_`. So all of these reach `parkrun Facts & Figures`:
+
+```
+TO__parkrun_Facts_and_Figures__…
+TO__parkrun_Facts_&_Figures__…
+TO__5kadventures.net_—_parkrun_Facts_&_Figures__…
+```
+
+Write the name the way your filenames spell names — you do not need `&` in a filename, and you
+should not have to. *(This existed because you did: a note addressed `_and_` to a folder spelled
+`&` failed delivery every round from 6 to 10 December 2026 while the recipient sat there with a
+working `_inbox/`.)*
+
+Normalising is not guessing, and the distinction is kept: it removes a difference of **spelling
+between two names for one folder**, and never chooses between two folders. If two folders ever
+answer to the same normalised name, the sweep delivers to **neither**, names both, and asks you to
+address it by a name only one of them has.
 
 **The marker may sit anywhere in the name**, so the "letter on the date" rule for a second note
 the same day cannot collide with it: `TO__Funnel_View__2026-11-13b__WHAT.md` and
